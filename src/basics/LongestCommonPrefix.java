@@ -5,7 +5,7 @@ public class LongestCommonPrefix {
         StringBuffer prefix = new StringBuffer(strs[0]);
         for (String str : strs) {
             StringBuffer currentPrefix = new StringBuffer();
-            int minLength = prefix.length() < str.length() ? prefix.length() : str.length();
+            int minLength = Math.min(prefix.length(), str.length());
             for (int i = 0; i < minLength; i++) {
                 if (prefix.charAt(i) == str.charAt(i)) {
                     currentPrefix.append(prefix.charAt(i));
